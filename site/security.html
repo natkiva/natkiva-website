@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security · Natkiva</title>
+<meta name="description" content="How Natkiva protects patient information: each clinic in its own database, roles enforced by the database, an audit log nobody can edit, strong sign-in and no trackers.">
+<link rel="canonical" href="https://natkiva.com/security">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Natkiva">
+<meta property="og:title" content="Security · Natkiva">
+<meta property="og:description" content="How Natkiva protects patient information: each clinic in its own database, roles enforced by the database, an audit log nobody can edit, strong sign-in and no trackers.">
+<meta property="og:url" content="https://natkiva.com/security">
+<meta property="og:image" content="https://natkiva.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Natkiva: Intelligent healthcare. Connected.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14131E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css?v=20261111a">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Natkiva home"><img src="/assets/natkiva-logo-dark.png" alt="Natkiva" width="128" height="24"></a>
+    <nav class="nav" aria-label="Main"><a href="/platform">Platform</a><a href="/platform/ai-agents">AI agents</a><a href="/security" aria-current="page">Security</a><a href="/about">About</a><a href="/#faq">FAQ</a><a href="/contact">Contact</a></nav>
+    <div class="head-right">
+      <a class="btn btn-primary btn-small" href="/contact">Get in touch</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Menu"><a href="/platform">Platform</a><a href="/platform/ai-agents">AI agents</a><a href="/security" aria-current="page">Security</a><a href="/about">About</a><a href="/#faq">FAQ</a><a href="/contact">Contact</a></nav>
+</header>
+<main>
+<section class="page-hero on-ink"><div class="wrap">
+  <div class="eyebrow">Security</div>
+  <h1>How patient information is protected</h1>
+  <p class="lede">Natkiva is built with HIPAA in mind. These are the protections in place today.</p>
+</div></section>
+<section class="section"><div class="wrap"><div class="cards"><div class="card"><h3>Each clinic’s own database</h3><p>Every clinic’s data is kept in its own database on Amazon Web Services (AWS) in the United States, under a Business Associate Agreement. Nothing is shared between clinics.</p></div><div class="card"><h3>Roles, enforced twice</h3><p>Each person signs in with their own account and a role. What a role may see or change is enforced by the app and again by the database itself.</p></div><div class="card"><h3>An audit log nobody can edit</h3><p>Every view, export, sign-in and change of patient data is recorded with who did it and when. No staff role can change or delete the log.</p></div><div class="card"><h3>Strong staff sign-in</h3><p>A password plus a six-digit code by text or email, Face ID on a phone, automatic sign-out when idle, and a lock after repeated wrong passwords.</p></div><div class="card"><h3>Patients sign in separately</h3><p>Patients have their own portal login, never a staff account, with a code at every sign-in.</p></div><div class="card"><h3>Messages and files</h3><p>Patient messages stay inside the app instead of email. Files are checked for viruses before anyone can open them, and documents reach a patient only when staff share them.</p></div><div class="card"><h3>No trackers in the app</h3><p>The app carries no advertising or analytics scripts, so nothing a patient or staff member does in it is sent to an ad company.</p></div><div class="card"><h3>Texts with consent</h3><p>Patients are texted only after they agree, STOP is honoured, and texts are checked to keep medical details out. Campaign emails carry an unsubscribe link.</p></div><div class="card"><h3>Card numbers never stored</h3><p>Cards are entered on the payment processor’s own secure form. Natkiva never sees or stores a card number.</p></div></div></div></section>
+<section class="section soft">
+  <div class="wrap split s3">
+    <h2 class="h2">Where it stands</h2>
+    <div>
+      <ul class="stands">
+        <li>Natkiva is in active development, built and tested inside R2 Medical Clinic in Denver.</li>
+        <li>Each clinic signs its own agreements with the services it connects, such as its email provider.</li>
+      </ul>
+      <p class="stands-note">See the <a href="/privacy">Privacy Policy</a>. Security questions: <a href="mailto:admin@natkiva.com">admin@natkiva.com</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+<div class="on-ink">
+  <section class="closing"><div class="wrap">
+    <h2>One platform. Complete integration.<span>Smarter healthcare.</span></h2>
+    <div class="actions"><a class="btn btn-primary" href="/contact">Get in touch</a><a class="arrow" href="mailto:admin@natkiva.com">admin@natkiva.com</a></div>
+  </div></section>
+  <footer class="site-foot"><div class="wrap">
+    <div class="foot-grid">
+      <div class="brand"><img src="/assets/natkiva-logo-dark.png" alt="Natkiva" width="117" height="22" loading="lazy"><p class="tag">Intelligent healthcare. Connected.</p></div>
+      <div><h4>Platform</h4><a href="/platform/daily-workflow">Daily workflow</a><a href="/platform/scheduling">Scheduling</a><a href="/platform/records">Records</a><a href="/platform/communications">Calls, texts and email</a><a href="/platform/messaging">Secure messaging</a></div>
+      <div><h4>More</h4><a href="/platform/ai-agents">AI agents</a><a href="/platform/forms">Forms</a><a href="/platform/payments">Payments and billing</a><a href="/platform/operations">Clinic operations</a><a href="/platform/marketing">Marketing integration</a><a href="/platform/patient-portal">Patient portal</a></div>
+      <div><h4>Company</h4><a href="/about">About</a><a href="/security">Security</a><a href="/#faq">FAQ</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+    </div>
+    <div class="foot-end"><span>© 2026 Natkiva · Denver, Colorado · Designed by a physician.</span><span>Images on this site are illustrations and show sample data, not real patients or staff.</span></div>
+  </div></footer>
+</div>
+<script src="/site.js?v=20261111a"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+# natkiva.com: a static website only. No build step, no functions, no connection to the Natkiva app.
+[build]
+  publish = "site"
+  command = ""
+
+# Security headers for every path. The site loads only its own files and posts only to itself (Netlify Forms).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+
+# www -> apex
+[[redirects]]
+  from = "https://www.natkiva.com/*"
+  to = "https://natkiva.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.natkiva.com/*"
+  to = "https://natkiva.com/:splat"
+  status = 301
+  force = true
+
+# The old page address that already forwarded to Daily workflow
+[[redirects]]
+  from = "/platform/front-desk"
+  to = "/platform/daily-workflow"
+  status = 301
+  force = true
+
+# Pretty URLs exactly as the old site served them (/about served about.html, /privacy served privacy.html, ...).
+# Netlify normally does this by itself; these rules make it explicit, including /platform where a folder of the same name exists.
+[[redirects]]
+  from = "/platform"
+  to = "/platform.html"
+  status = 200
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+[[redirects]]
+  from = "/security"
+  to = "/security.html"
+  status = 200
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 200
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200
+[[redirects]]
+  from = "/terms"
+  to = "/terms.html"
+  status = 200
+[[redirects]]
+  from = "/thanks"
+  to = "/thanks.html"
+  status = 200
